@@ -1,0 +1,12 @@
+.link{
+    font-size: 20pt;
+}
+.link:cover{
+    color: red;
+}
+.link:link{
+    color: blue;
+}
+.link:visited {
+    color: greenyellow;
+}
